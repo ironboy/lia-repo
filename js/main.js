@@ -1,3 +1,3 @@
 // Loading internships data
 const liaList = await(await fetch('internships.json')).json();
-console.log(liaLis);
+console.log(liaList);
