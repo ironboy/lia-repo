@@ -4,4 +4,4 @@ import { listLiaPlaces } from "./listLiaPlaces.js";
 const liaList = await (await fetch('internships.json')).json();
 console.log(liaList);
 
-document.body.innerHTML = listLiaPlaces(liaList);
+document.querySelector('main').innerHTML = listLiaPlaces(liaList);
